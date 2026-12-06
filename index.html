@@ -24,27 +24,41 @@
                 🤖🧪 <span class="text-lg font-semibold text-[#0C1968]">AARCH Group</span>
             </a>
 
-            <!-- Navigation Menu -->
-            <nav>
-                <ul class="flex space-x-6">
-                    <li><a href="#home"
-                            class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Home</a>
-                    </li>
-                    <li><a href="#research"
-                            class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Research</a>
-                    </li>
-                    <li><a href="publications.html"
-                            class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Publications</a>
-                    </li>
-                    <li><a href="#people"
-                            class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">People</a>
-                    </li>
-                    <li><a href="#contact"
-                            class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Contact</a>
-                    </li>
+            <!-- Navigation Menu (desktop) -->
+            <nav class="hidden lg:block" aria-label="Main">
+                <ul class="flex space-x-4">
+                    <li><a href="#home" class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Home</a></li>
+                    <li><a href="#research" class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Research</a></li>
+                    <li><a href="publications.html" class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Publications</a></li>
+                    <li><a href="#people" class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">People</a></li>
+                    <li><a href="#openings" class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Join Us</a></li>
+                    <li><a href="#contact" class="nav-link text-gray-600 hover:text-[#C2A87E] transition-colors text-lg font-medium py-2 px-3 rounded-md hover:bg-blue-50">Contact</a></li>
                 </ul>
             </nav>
+
+            <!-- Menu button (phones and tablets) -->
+            <button id="menu-toggle" type="button" class="lg:hidden p-2 rounded-md text-[#0C1968] hover:bg-gray-100"
+                aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+                <svg id="menu-icon-open" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+                <svg id="menu-icon-close" class="w-7 h-7 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
         </div>
+
+        <!-- Mobile menu -->
+        <nav id="mobile-menu" class="hidden lg:hidden border-t border-gray-100 mt-4" aria-label="Main (mobile)">
+            <div class="container mx-auto px-4 py-2 space-y-1">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-[#C2A87E]">Home</a>
+                <a href="#research" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-[#C2A87E]">Research</a>
+                <a href="publications.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-[#C2A87E]">Publications</a>
+                <a href="#people" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-[#C2A87E]">People</a>
+                <a href="#openings" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-[#C2A87E]">Join Us</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-blue-50 hover:text-[#C2A87E]">Contact</a>
+            </div>
+        </nav>
     </header>
 
     <!-- Hero Section -->
@@ -161,8 +175,9 @@
                         International asynchronous AI-led chemical optimisation across chemistry laboratories, in
                         collaboration with AIchemy and the Acceleration Consortium.
                     </p>
-                    <a href=" " target="_blank" rel="noopener noreferrer"
-                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a>
+                    <!-- TODO: add the grant URL and un-comment this link
+                    <a href="" target="_blank" rel="noopener noreferrer"
+                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a> -->
                 </div>
                 <div
                     class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 border-t-4 border-[#C2A87E]">
@@ -312,24 +327,23 @@
                         of Chemistry, a Royal Academy of Engineering Research Fellow and Research Area Lead at the Henry Royce Institute.
                     </p>
                     <div class="mt-4 flex justify-center space-x-3">
-                        <a href="https://www.liverpool.ac.uk/people/gabriella-pizzuto"
-                            class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="Personal Website">
+                        <a href="https://www.liverpool.ac.uk/people/gabriella-pizzuto" target="_blank" rel="noopener"
+                            class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="University Profile">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
                                     clip-rule="evenodd"></path>
                             </svg>
                         </a>
-                        <a href="https://gabriellapizzuto.github.io"
-                            class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                        <a href="https://gabriellapizzuto.github.io" target="_blank" rel="noopener"
+                            class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="Personal Website">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                                 xmlns="http://www.w3.org/2000/svg">
-                                <path fill-rule="evenodd"
-                                    d="M10 0C4.477 0 0 4.484 0 10.017c0 4.417 2.865 8.167 6.839 9.48.5.092.682-.217.682-.483 0-.237-.008-.867-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.107-1.464-1.107-1.464-.905-.618.069-.606.069-.606 1.002.071 1.531 1.032 1.531 1.032.892 1.529 2.341 1.089 2.91.833.091-.647.35-1.089.636-1.338-2.22-.253-4.555-1.111-4.555-4.943 0-1.091.39-1.984 1.029-2.682-.103-.253-.446-1.27.097-2.659 0 0 .84-.27 2.75 1.025A9.564 9.564 0 0110 4.877c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.025 2.747-1.025.546 1.388.202 2.406.1 2.659.64.698 1.028 1.591 1.028 2.682 0 3.841-2.339 4.686-4.566 4.935.359.308.678.917.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.579.688.482C17.139 18.183 20 14.43 20 10.017 20 4.484 15.522 0 10 0z"
-                                    clip-rule="evenodd"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
                             </svg>
                         </a>
-                        <a href="https://uk.linkedin.com/in/gabriella-pizzuto-2847bb61"
+                        <a href="https://uk.linkedin.com/in/gabriella-pizzuto-2847bb61" target="_blank" rel="noopener"
                             class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -351,14 +365,14 @@
 		            <p class="text-gray-600 text-sm">My research focuses on modeling and optimisation for robotic systems in automated chemistry laboratories. I am particularly interested in developing methods to improve efficiency, robustness, and adaptability in experimental workflows.</p>
 		            <div class="mt-4 flex justify-center space-x-3">
 		                <a href="https://profiles.liverpool.ac.uk/35176-xin-yang" target="_blank" rel="noopener"
-		                    class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="Personal Website">
+		                    class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="University Profile">
 		                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 		                        xmlns="http://www.w3.org/2000/svg">
 		                        <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
 		                            clip-rule="evenodd"></path>
 		                    </svg>
 		                </a>
-		                <a href="https://github.com/XinYang0906" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
+		                <a href="https://github.com/XinYang0906" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
 		                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 		                        xmlns="http://www.w3.org/2000/svg">
 		                        <path fill-rule="evenodd"
@@ -366,7 +380,7 @@
 		                            clip-rule="evenodd"></path>
 		                    </svg>
 		                </a>
-		                <a href="https://www.linkedin.com/in/xinyang-qmul" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
+		                <a href="https://www.linkedin.com/in/xinyang-qmul" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
 		                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 		                        xmlns="http://www.w3.org/2000/svg">
 		                        <path fill-rule="evenodd"
@@ -387,14 +401,14 @@
 		            <p class="text-gray-600 text-sm">I am a Postdoctoral Research Associate in robotic manipulation for autonomous laboratories. My research involves vision-language-action models, reinforcement learning and learning from human feedback, with a focus on safety. I also work on a collaborative project between AIchemy and the Acceleration Consortium on transferable robotic workflows across chemistry labs.</p>
 		            <div class="mt-4 flex justify-center space-x-3">
 		                <a href="https://www.liverpool.ac.uk/people/ilias-kazantzidis" target="_blank" rel="noopener"
-		                    class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="Personal Website">
+		                    class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="University Profile">
 		                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 		                        xmlns="http://www.w3.org/2000/svg">
 		                        <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
 		                            clip-rule="evenodd"></path>
 		                    </svg>
 		                </a>
-		                <a href="https://github.com/ilkaza" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
+		                <a href="https://github.com/ilkaza" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
 		                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 		                        xmlns="http://www.w3.org/2000/svg">
 		                        <path fill-rule="evenodd"
@@ -402,7 +416,7 @@
 		                            clip-rule="evenodd"></path>
 		                    </svg>
 		                </a>
-		                <a href="https://www.linkedin.com/in/ilkaza" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
+		                <a href="https://www.linkedin.com/in/ilkaza" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
 		                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 		                        xmlns="http://www.w3.org/2000/svg">
 		                        <path fill-rule="evenodd"
@@ -423,7 +437,7 @@
 				        Materials Design)</p>
 				    <p class="text-gray-600 text-sm"> I specialise in bridging the sim-to-reality gap in robotic manipulation by integrating physical insights into computational models. My current work focuses on the autonomous manipulation of granular materials to accelerate the pace of materials discovery. </p>
 				    <div class="mt-4 flex justify-center space-x-3">
-				        <a href="https://github.com/nikolaradulov"
+				        <a href="https://github.com/nikolaradulov" target="_blank" rel="noopener"
 				            class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
 				            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
 				                xmlns="http://www.w3.org/2000/svg">
@@ -445,7 +459,7 @@
                         Materials Design) </p>
                     <p class="text-gray-600 text-sm">My research project aims to enhance the capabilities and situational awareness of autonomous robotic systems in chemistry laboratory environments, with an overarching goal of improving their safety and enhancing human-robot interaction.</p>
                     <div class="mt-4 flex justify-center space-x-3">
-                        <a href="https://github.com/AnnaKisil"
+                        <a href="https://github.com/AnnaKisil" target="_blank" rel="noopener"
                             class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -454,7 +468,7 @@
                                     clip-rule="evenodd"></path>
                             </svg>
                         </a>
-                        <a href="https://www.linkedin.com/in/anna-k-239683134/" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/anna-k-239683134/" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd"
@@ -507,11 +521,11 @@
                     <h3 class="text-xl font-semibold text-gray-900">Laura Jones</h3>
                     <p class="text-[#0C1968] text-sm mb-2">PhD Student (CDT DAMC) </p>
                     <p class="text-gray-600 text-sm">My research is focused on using imitation learning techniques to
-                        develop safer robotics chemists. I have a backround in industrial control and I am interested in
+                        develop safer robotics chemists. I have a background in industrial control and I am interested in
                         blending traditional control strategies with learning methods to equip robot chemists with
                         autonomy and safety assurance.</p>
                     <div class="mt-4 flex justify-center space-x-3">
-                        <a href="https://github.com/LJones-alt"
+                        <a href="https://github.com/LJones-alt" target="_blank" rel="noopener"
                             class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -520,7 +534,7 @@
                                     clip-rule="evenodd"></path>
                             </svg>
                         </a>
-                        <a href="https://www.linkedin.com/in/laura-jones-76b3a0a3/" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/laura-jones-76b3a0a3/" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd"
@@ -541,7 +555,7 @@
                     <p class="text-[#0C1968] text-sm mb-2">PhD Student (CDT DAMC) </p>
                     <p class="text-gray-600 text-sm">My research focuses on automating pharmaceutical dissolution testing in collaboration with Bristol Myers Squibb. I am particularly interested in uncertainty-aware, human-in-the-loop robotic systems that can intelligently determine when to act autonomously and when to defer to human expertise.</p>
                     <div class="mt-4 flex justify-center space-x-3">
-                        <a href="https://github.com/ac1asana"
+                        <a href="https://github.com/ac1asana" target="_blank" rel="noopener"
                             class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -550,7 +564,7 @@
                                     clip-rule="evenodd"></path>
                             </svg>
                         </a>
-                        <a href="https://www.linkedin.com/in/ayesha-sana-99627b1a4/" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/ayesha-sana-99627b1a4/" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd"
@@ -566,9 +580,10 @@
                     <div class="w-32 h-32 mx-auto mb-4 overflow-hidden rounded-md bg-[#0C1968] text-[#C2A87E] flex items-center justify-center text-3xl font-bold">MS</div>
                     <h3 class="text-xl font-semibold text-gray-900">Matthew Stock</h3>
                     <p class="text-[#0C1968] text-sm mb-2">PhD Student (EPSRC NIA) </p>
-                    <p class="text-gray-600 text-sm"> </p>
+                    <!-- TODO: add a one-to-two sentence research bio -->
+                    <p class="text-gray-600 text-sm"></p>
                     <div class="mt-4 flex justify-center space-x-3">
-                        <a href="https://github.com/stockmj"
+                        <a href="https://github.com/stockmj" target="_blank" rel="noopener"
                             class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -585,9 +600,10 @@
                     <div class="w-32 h-32 mx-auto mb-4 overflow-hidden rounded-md bg-[#0C1968] text-[#C2A87E] flex items-center justify-center text-3xl font-bold">TL</div>
                     <h3 class="text-xl font-semibold text-gray-900">Thomas Little</h3>
                     <p class="text-[#0C1968] text-sm mb-2">PhD Student (AIchemy) </p>
-                    <p class="text-gray-600 text-sm"> </p>
+                    <!-- TODO: add a one-to-two sentence research bio -->
+                    <p class="text-gray-600 text-sm"></p>
                     <div class="mt-4 flex justify-center space-x-3">
-                        <a href="https://github.com/VideoDroid"
+                        <a href="https://github.com/VideoDroid" target="_blank" rel="noopener"
                             class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="GitHub">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -596,7 +612,7 @@
                                     clip-rule="evenodd"></path>
                             </svg>
                         </a>
-                        <a href="https://www.linkedin.com/in/thomas-j-little/" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/thomas-j-little/" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#C2A87E] transition-colors" title="LinkedIn">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd"
@@ -778,7 +794,7 @@
                     <p class="text-blue-200 text-sm mt-1">Advancing Autonomous Robotic Chemists</p>
                     <p class="text-blue-200 text-sm">University of Liverpool</p>
                 </div>
-                <div class="flex gap-8 text-sm text-blue-200">
+                <div class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-blue-200">
                     <a href="#research" class="hover:text-[#C2A87E] transition-colors">Research</a>
                     <a href="#publications" class="hover:text-[#C2A87E] transition-colors">Publications</a>
                     <a href="#people" class="hover:text-[#C2A87E] transition-colors">People</a>
@@ -791,6 +807,24 @@
             </div>
         </div>
     </footer>
+    <!-- Mobile menu toggle -->
+    <script>
+        (function () {
+            const btn = document.getElementById('menu-toggle');
+            const menu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+            function setOpen(open) {
+                menu.classList.toggle('hidden', !open);
+                openIcon.classList.toggle('hidden', open);
+                closeIcon.classList.toggle('hidden', !open);
+                btn.setAttribute('aria-expanded', String(open));
+                btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            }
+            btn.addEventListener('click', () => setOpen(menu.classList.contains('hidden')));
+            menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+        })();
+    </script>
     <!-- Scroll fade-in observer -->
     <script>
         const observer = new IntersectionObserver((entries) => {
