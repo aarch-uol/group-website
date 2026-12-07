@@ -145,63 +145,131 @@
             <!-- Funded Projects Section -->
             <h2 class="text-4xl font-bold text-gray-900 mb-4 mt-20 text-center">Funded Projects</h2>
             <div class="h-1 w-24 bg-[#C2A87E] mx-auto mb-12"></div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                <div
-                    class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 border-t-4 border-[#C2A87E]">
-                    <h3 class="text-2xl font-semibold text-[#0C1968] mb-4">Royal Academy of Engineering Research
-                        Fellowship</h3>
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        Upskilling Robotic Scientists For Long-term Laboratory Workflows.
-                    </p>
-                    <a href="https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for-research/research-awardees/research-fellowships-awardees/2023-2028/dr-gabriella-pizzuto/"
-                        target="_blank" rel="noopener noreferrer"
-                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a>
+            <!-- Principal investigator grants first, then co-investigator grants -->
+            <div class="max-w-5xl mx-auto space-y-6">
+                <!-- RAEng Research Fellowship -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col md:flex-row items-start md:items-center border-t-4 border-[#C2A87E]">
+                    <div class="flex-shrink-0 w-32 mb-4 md:mb-0 md:mr-6">
+                        <img src="images/logos/raeng.png" alt="Royal Academy of Engineering" class="w-full h-14 object-contain object-left md:object-center">
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-xs font-semibold tracking-wide uppercase text-gray-500 mb-1">Royal Academy of Engineering · Research Fellowship</p>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Upskilling Robotic Scientists for Long-Term Laboratory Workflows <span class="text-base font-normal text-gray-500">(2023–2028)</span></h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Today&#8217;s robotic scientists are limited to simple tasks such as moving vials between instruments. This fellowship equips them with human laboratory skills through robot learning, producing intelligent robotic scientists capable of generalising across different contact-rich laboratory skills, adaptable to more autonomous experimental workflows, and able to mitigate failure cases.
+                        </p>
+                        <div class="flex items-center justify-between gap-3 flex-wrap">
+                            
+                            <a href="https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for-research/research-awardees/research-fellowships-awardees/2023-2028/dr-gabriella-pizzuto/" target="_blank" rel="noopener"
+                                class="inline-flex items-center gap-1.5 bg-[#0C1968] text-[#C2A87E] hover:bg-blue-950 text-xs font-bold px-3 py-1.5 rounded-md transition-colors duration-200 ml-auto">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
+                                Award Page
+                            </a>
+                        </div>
+                    </div>
                 </div>
 
-                <div
-                    class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 border-t-4 border-[#C2A87E]">
-                    <h3 class="text-2xl font-semibold text-[#0C1968] mb-4">EPSRC New Investigator Award</h3>
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        Accelerating Laboratory Automation Through Learning Tool Morphology For Robotic Chemists.
-                    </p>
-                    <a href="https://gtr.ukri.org/projects?ref=UKRI2999" target="_blank" rel="noopener noreferrer"
-                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a>
-                </div>
-                <div
-                    class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 border-t-4 border-[#C2A87E]">
-                    <h3 class="text-2xl font-semibold text-[#0C1968] mb-4">EPSRC International Centre to Centre Research Collaboration Grant</h3>
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        International asynchronous AI-led chemical optimisation across chemistry laboratories, in
-                        collaboration with AIchemy and the Acceleration Consortium.
-                    </p>
-                    <!-- TODO: add the grant URL and un-comment this link
-                    <a href="" target="_blank" rel="noopener noreferrer"
-                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a> -->
-                </div>
-                <div
-                    class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 border-t-4 border-[#C2A87E]">
-                    <h3 class="text-2xl font-semibold text-[#0C1968] mb-4">EPSRC AIchemy Frontier Fund Award</h3>
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        Human-AI Teaming in Chemistry (HATCh), in
-                        collaboration with University of York and University of Sheffield.
-                    </p>
-                    <a href="https://aichemy.ac.uk/aichemy-frontier-fund-world-leading-research-at-the-intersection-of-ai-and-chemistry/" target="_blank" rel="noopener noreferrer"
-                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a>
+                <!-- EPSRC New Investigator Award -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col md:flex-row items-start md:items-center border-t-4 border-[#C2A87E]">
+                    <div class="flex-shrink-0 w-32 mb-4 md:mb-0 md:mr-6">
+                        <img src="images/logos/epsrc.svg" alt="Engineering and Physical Sciences Research Council (EPSRC)" class="w-full h-14 object-contain object-left md:object-center">
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-xs font-semibold tracking-wide uppercase text-gray-500 mb-1">EPSRC · New Investigator Award</p>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Accelerating Laboratory Automation Through Learning Tool Morphology for Robotic Chemists <span class="text-base font-normal text-gray-500">(2026–2029)</span></h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Robot end-effectors do not have the same level of dexterity as human hands, so they cannot perform human-equivalent laboratory skills. Rather than manually redesigning end-effectors, this project learns the morphology of laboratory tools for robotic chemists, optimising each tool together with how it is used for contact-rich robot-material manipulation tasks.
+                        </p>
+                        <div class="flex items-center justify-between gap-3 flex-wrap">
+                            
+                            <a href="https://gtr.ukri.org/projects?ref=UKRI2999" target="_blank" rel="noopener"
+                                class="inline-flex items-center gap-1.5 bg-[#0C1968] text-[#C2A87E] hover:bg-blue-950 text-xs font-bold px-3 py-1.5 rounded-md transition-colors duration-200 ml-auto">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
+                                Award Page
+                            </a>
+                        </div>
+                    </div>
                 </div>
 
-                <div
-                    class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 border-t-4 border-[#C2A87E]">
-                    <h3 class="text-2xl font-semibold text-[#0C1968] mb-4">AIchemy Pump Priming Grant</h3>
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        Transforming Chemistry Labs with Safe and Intuitive Human-in-the-Loop Robotic Systems, in
-                        collaboration with Dr. Luis Figueredo at the University of Nottingham.
-                    </p>
-                    <a href="https://aichemy.ac.uk/funded-projects/" target="_blank" rel="noopener noreferrer"
-                        class="text-[#0C1968] hover:underline font-medium">Learn More &rarr;</a>
+                <!-- EPSRC International Centre to Centre -->
+                <!-- TODO: add the project years after the title, e.g. (2025–2028) -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col md:flex-row items-start md:items-center border-t-4 border-[#C2A87E]">
+                    <div class="flex-shrink-0 w-32 mb-4 md:mb-0 md:mr-6">
+                        <img src="images/logos/epsrc.svg" alt="Engineering and Physical Sciences Research Council (EPSRC)" class="w-full h-14 object-contain object-left md:object-center">
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-xs font-semibold tracking-wide uppercase text-gray-500 mb-1">EPSRC · International Centre to Centre Research Collaboration</p>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">International Asynchronous AI-Led Chemical Optimisation Across Chemistry Laboratories</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Led by Imperial College London, this international centre-to-centre collaboration between the EPSRC AI for Chemistry Hub (AIchemy) and Canada&#8217;s Acceleration Consortium, fusing tools, facilities and multimodal data across laboratories to discover new materials through a distributed research approach. Our work focuses on robotic workflows that can be transferred between laboratories.
+                        </p>
+                        <div class="flex items-center justify-between gap-3 flex-wrap">
+                            
+                            <!-- TODO: add a link button here once there is a project page -->
+                        </div>
+                    </div>
                 </div>
+
+                <!-- AIchemy Frontier Fund (HATCh) -->
+                <!-- TODO: add the project years after the title -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col md:flex-row items-start md:items-center border-t-4 border-[#C2A87E]">
+                    <div class="flex-shrink-0 w-32 mb-4 md:mb-0 md:mr-6">
+                        <img src="images/logos/aichemy.png" alt="AIchemy – AI for Chemistry" class="w-full h-14 object-contain object-left md:object-center">
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-xs font-semibold tracking-wide uppercase text-gray-500 mb-1">AIchemy · Frontier Fund</p>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Human-AI Teaming for Chemistry (HATCh)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            A step-change in synthetic chemistry can only be realised through an intelligent and physical synergy between human chemists, AI coordinators, robotic platforms and chemistry equipment. Led by the University of York, with the University of Sheffield, HATCh will provide and validate such a framework, creating an accessible, truly collaborative laboratory of the future. Our work focuses on foundational robotic skills for synthetic chemistry.
+                        </p>
+                        <div class="flex items-center justify-between gap-3 flex-wrap">
+                            
+                            <a href="https://aichemy.ac.uk/aichemy-frontier-fund-world-leading-research-at-the-intersection-of-ai-and-chemistry/" target="_blank" rel="noopener"
+                                class="inline-flex items-center gap-1.5 bg-[#0C1968] text-[#C2A87E] hover:bg-blue-950 text-xs font-bold px-3 py-1.5 rounded-md transition-colors duration-200 ml-auto">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
+                                Award Page
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AIchemy Pump Priming -->
+                <!-- TODO: add the project years after the title -->
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col md:flex-row items-start md:items-center border-t-4 border-[#C2A87E]">
+                    <div class="flex-shrink-0 w-32 mb-4 md:mb-0 md:mr-6">
+                        <img src="images/logos/aichemy.png" alt="AIchemy – AI for Chemistry" class="w-full h-14 object-contain object-left md:object-center">
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-xs font-semibold tracking-wide uppercase text-gray-500 mb-1">AIchemy · Pump Priming</p>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Transforming Chemistry Labs with Safe and Intuitive Human-in-the-Loop Robotic Systems</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-3">
+                            Led by the University of Nottingham, this project tackles a key safety risk when robots handle chemicals: material spillage. Robots learn experimental tasks from chemists' demonstrations, with no programming needed, while a dedicated safety layer keeps vials and glassware stable so that materials are transported without spilling.
+                        </p>
+                        <div class="flex items-center justify-between gap-3 flex-wrap">
+                            
+                            <a href="https://aichemy.ac.uk/funded-projects/" target="_blank" rel="noopener"
+                                class="inline-flex items-center gap-1.5 bg-[#0C1968] text-[#C2A87E] hover:bg-blue-950 text-xs font-bold px-3 py-1.5 rounded-md transition-colors duration-200 ml-auto">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
+                                Award Page
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add more projects here: copy one card above and change the logo, text, role and link -->
             </div>
-            <!-- Add more projects as needed -->
         </div>
     </section>
 
